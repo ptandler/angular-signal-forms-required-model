@@ -12,14 +12,14 @@ dependencies:
     specifier: 21.0.3
     version: 21.0.3(@angular/core@21.0.3)(rxjs@7.8.2)
   '@angular/compiler':
-    specifier: 21.0.3
-    version: 21.0.3
+    specifier: 21.0.7
+    version: 21.0.7
   '@angular/core':
     specifier: 21.0.3
-    version: 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+    version: 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
   '@angular/forms':
     specifier: 21.0.3
-    version: 21.0.3(@angular/common@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(@standard-schema/spec@1.0.0)(rxjs@7.8.2)
+    version: 21.0.3(@angular/common@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(@standard-schema/spec@1.1.0)(rxjs@7.8.2)
   '@angular/platform-browser':
     specifier: 21.0.3
     version: 21.0.3(@angular/animations@21.0.3)(@angular/common@21.0.3)(@angular/core@21.0.3)
@@ -36,13 +36,13 @@ dependencies:
 devDependencies:
   '@angular/build':
     specifier: 21.0.2
-    version: 21.0.2(@angular/compiler-cli@21.0.3)(@angular/compiler@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(tslib@2.8.1)(typescript@5.9.3)
+    version: 21.0.2(@angular/compiler-cli@21.0.3)(@angular/compiler@21.0.7)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(tslib@2.8.1)(typescript@5.9.3)
   '@angular/cli':
     specifier: 21.0.2
     version: 21.0.2
   '@angular/compiler-cli':
     specifier: 21.0.3
-    version: 21.0.3(@angular/compiler@21.0.3)(typescript@5.9.3)
+    version: 21.0.3(@angular/compiler@21.0.7)(typescript@5.9.3)
   typescript:
     specifier: ^5.9.3
     version: 5.9.3
@@ -229,10 +229,10 @@ packages:
     peerDependencies:
       '@angular/core': 21.0.3
     dependencies:
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  /@angular/build@21.0.2(@angular/compiler-cli@21.0.3)(@angular/compiler@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(tslib@2.8.1)(typescript@5.9.3):
+  /@angular/build@21.0.2(@angular/compiler-cli@21.0.3)(@angular/compiler@21.0.7)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(tslib@2.8.1)(typescript@5.9.3):
     resolution: {integrity: sha512-5ZW4GZxAUXV7Vin+c42wKf6HhkYsexeUSb45K+f6aQVxLAwCEegJWwfQ6bReDw1ANDzXIA1Osh4zcsgOQ58EDw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
     peerDependencies:
@@ -280,9 +280,9 @@ packages:
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.2100.2
-      '@angular/compiler': 21.0.3
-      '@angular/compiler-cli': 21.0.3(@angular/compiler@21.0.3)(typescript@5.9.3)
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/compiler': 21.0.7
+      '@angular/compiler-cli': 21.0.3(@angular/compiler@21.0.7)(typescript@5.9.3)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       '@angular/platform-browser': 21.0.3(@angular/animations@21.0.3)(@angular/common@21.0.3)(@angular/core@21.0.3)
       '@babel/core': 7.28.4
       '@babel/helper-annotate-as-pure': 7.27.3
@@ -365,11 +365,11 @@ packages:
       '@angular/core': 21.0.3
       rxjs: ^6.5.3 || ^7.4.0
     dependencies:
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  /@angular/compiler-cli@21.0.3(@angular/compiler@21.0.3)(typescript@5.9.3):
+  /@angular/compiler-cli@21.0.3(@angular/compiler@21.0.7)(typescript@5.9.3):
     resolution: {integrity: sha512-zb8Wl8Knsdp0nDvIljR9Y0T79OgzaJm45MvtTBTl7T9lw9kpJvVf09RfTLNtk7VS8ieDPZgDb2c6gpQRODIjjw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     hasBin: true
@@ -380,7 +380,7 @@ packages:
       typescript:
         optional: true
     dependencies:
-      '@angular/compiler': 21.0.3
+      '@angular/compiler': 21.0.7
       '@babel/core': 7.28.4
       '@jridgewell/sourcemap-codec': 1.5.5
       chokidar: 4.0.3
@@ -394,13 +394,13 @@ packages:
       - supports-color
     dev: true
 
-  /@angular/compiler@21.0.3:
-    resolution: {integrity: sha512-s9IN4Won1lTmO2vUIIMc4zZHQ2A68pYr/BiieM6frYBhRAwtdyqZW0C5TTeRlFhHe+jMlOdbaJwF8OJrFT7drQ==}
+  /@angular/compiler@21.0.7:
+    resolution: {integrity: sha512-Qsjx0OrOquyx10fMynkHilRRoZy9qJcstHdML7NGKg887xqHW4YvgNKREIXmKYjnV6sUBBUxJUD1L5ouarb/YA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     dependencies:
       tslib: 2.8.1
 
-  /@angular/core@21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2):
+  /@angular/core@21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2):
     resolution: {integrity: sha512-/7a2FyZp5cyjNiwuNLr889KA8DVKSTcTtZJpz57Z9DpmZhPscDOWQqLn9f8jeEwbWllvgrXJi8pKSa78r8JAwA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     peerDependencies:
@@ -413,11 +413,11 @@ packages:
       zone.js:
         optional: true
     dependencies:
-      '@angular/compiler': 21.0.3
+      '@angular/compiler': 21.0.7
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  /@angular/forms@21.0.3(@angular/common@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(@standard-schema/spec@1.0.0)(rxjs@7.8.2):
+  /@angular/forms@21.0.3(@angular/common@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(@standard-schema/spec@1.1.0)(rxjs@7.8.2):
     resolution: {integrity: sha512-W60auwyDmsglIlHAbP/eol0LyzQ6FCz8LHghNx2B4RjIpuIMyjBLBZfC0JHU0gyiKB/JfX8W4FdphvyT7I4sIw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     peerDependencies:
@@ -428,9 +428,9 @@ packages:
       rxjs: ^6.5.3 || ^7.4.0
     dependencies:
       '@angular/common': 21.0.3(@angular/core@21.0.3)(rxjs@7.8.2)
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       '@angular/platform-browser': 21.0.3(@angular/animations@21.0.3)(@angular/common@21.0.3)(@angular/core@21.0.3)
-      '@standard-schema/spec': 1.0.0
+      '@standard-schema/spec': 1.1.0
       rxjs: 7.8.2
       tslib: 2.8.1
     dev: false
@@ -448,7 +448,7 @@ packages:
     dependencies:
       '@angular/animations': 21.0.3(@angular/core@21.0.3)
       '@angular/common': 21.0.3(@angular/core@21.0.3)(rxjs@7.8.2)
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       tslib: 2.8.1
 
   /@angular/router@21.0.3(@angular/common@21.0.3)(@angular/core@21.0.3)(@angular/platform-browser@21.0.3)(rxjs@7.8.2):
@@ -461,7 +461,7 @@ packages:
       rxjs: ^6.5.3 || ^7.4.0
     dependencies:
       '@angular/common': 21.0.3(@angular/core@21.0.3)(rxjs@7.8.2)
-      '@angular/core': 21.0.3(@angular/compiler@21.0.3)(rxjs@7.8.2)
+      '@angular/core': 21.0.3(@angular/compiler@21.0.7)(rxjs@7.8.2)
       '@angular/platform-browser': 21.0.3(@angular/animations@21.0.3)(@angular/common@21.0.3)(@angular/core@21.0.3)
       rxjs: 7.8.2
       tslib: 2.8.1
@@ -632,8 +632,8 @@ packages:
       '@babel/helper-validator-identifier': 7.28.5
     dev: true
 
-  /@emnapi/core@1.7.1:
-    resolution: {integrity: sha512-o1uhUASyo921r2XtHYOHy7gdkGLge8ghBEQHMWmyJFoXlpU58kIrhhN3w26lpQb6dspetweapMn2CSNwQ8I4wg==}
+  /@emnapi/core@1.8.1:
+    resolution: {integrity: sha512-AvT9QFpxK0Zd8J0jopedNm+w/2fIzvtPKPjqyw9jwvBaReTTqPBk9Hixaz7KbjimP+QNz605/XnjFcDAL2pqBg==}
     requiresBuild: true
     dependencies:
       '@emnapi/wasi-threads': 1.1.0
@@ -641,8 +641,8 @@ packages:
     dev: true
     optional: true
 
-  /@emnapi/runtime@1.7.1:
-    resolution: {integrity: sha512-PVtJr5CmLwYAU9PZDMITZoR5iAOShYREoR45EyyLrbntV50mdePTgUn4AmOw90Ifcj+x2kRjdzr1HP3RrNiHGA==}
+  /@emnapi/runtime@1.8.1:
+    resolution: {integrity: sha512-mehfKSMWjjNol8659Z8KxEMrdSJDDot5SXMq00dM8BN4o+CLNXQ0xH2V7EchNHV4RmbZLmmPdEaXZc5H2FXmDg==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
@@ -1731,12 +1731,12 @@ packages:
     dev: true
     optional: true
 
-  /@napi-rs/wasm-runtime@1.1.0:
-    resolution: {integrity: sha512-Fq6DJW+Bb5jaWE69/qOE0D1TUN9+6uWhCeZpdnSBk14pjLcCWR7Q8n49PTSPHazM37JqrsdpEthXy2xn6jWWiA==}
+  /@napi-rs/wasm-runtime@1.1.1:
+    resolution: {integrity: sha512-p64ah1M1ld8xjWv3qbvFwHiFVWrq1yFvV4f7w+mzaqiR4IlSgkqhcRdHwsGgomwzBH51sRY4NEowLxnaBjcW/A==}
     requiresBuild: true
     dependencies:
-      '@emnapi/core': 1.7.1
-      '@emnapi/runtime': 1.7.1
+      '@emnapi/core': 1.8.1
+      '@emnapi/runtime': 1.8.1
       '@tybys/wasm-util': 0.10.1
     dev: true
     optional: true
@@ -2078,7 +2078,7 @@ packages:
     cpu: [wasm32]
     requiresBuild: true
     dependencies:
-      '@napi-rs/wasm-runtime': 1.1.0
+      '@napi-rs/wasm-runtime': 1.1.1
     dev: true
     optional: true
 
@@ -2350,8 +2350,8 @@ packages:
       '@sigstore/protobuf-specs': 0.5.0
     dev: true
 
-  /@standard-schema/spec@1.0.0:
-    resolution: {integrity: sha512-m2bOd0f2RT9k8QJx1JN85cZYyH1RqFBdlwtkSlf4tBDYLCiiZnv1fIIwacK6cqwXavOydf0NPToMQgpKq+dVlA==}
+  /@standard-schema/spec@1.1.0:
+    resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
     dev: false
 
   /@tufjs/canonical-json@2.0.0:
@@ -2868,6 +2868,7 @@ packages:
     resolution: {integrity: sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==}
     engines: {node: '>=18'}
     hasBin: true
+    requiresBuild: true
     optionalDependencies:
       '@esbuild/aix-ppc64': 0.25.12
       '@esbuild/android-arm': 0.25.12
@@ -2901,6 +2902,7 @@ packages:
     resolution: {integrity: sha512-3Hq7jri+tRrVWha+ZeIVhl4qJRha/XjRNSopvTsOaCvfPHrflTYTcUFcEjMKdxofsXXsdc4zjg5NOTnL4Gl57Q==}
     engines: {node: '>=18'}
     hasBin: true
+    requiresBuild: true
     optionalDependencies:
       '@esbuild/aix-ppc64': 0.26.0
       '@esbuild/android-arm': 0.26.0
